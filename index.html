@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow - Productivity App</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/6f8e4d0f6d.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-content">
+      <div class="logo">
+        <div class="logo-icon" aria-label="TaskFlow Logo">✓</div>
+        <span>TaskFlow</span>
+      </div>
+      <nav class="nav" id="navMenu" aria-label="Main Navigation">
+        <a href="#features">Features</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="loginBtn" class="icon-btn" aria-label="Login"><i class="fas fa-user" aria-hidden="true"></i> Login</button>
+        <button class="btn-primary">Get Started</button>
+        <button id="menuToggle" class="hamburger" aria-label="Toggle Menu"><i class="fas fa-bars" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="section hero">
+    <div class="container center">
+      <h1>Organize Your Tasks Effortlessly</h1>
+      <p>
+        Boost your productivity with smart task management, reminders, and collaboration tools.
+      </p>
+      <div class="actions">
+        <button class="btn-primary">Start Free Trial →</button>
+        <button class="btn-outline">Watch Demo</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="section features">
+    <div class="container">
+      <h2>Powerful Features</h2>
+      <p class="subtitle">Everything you need to stay organized in 2025</p>
+      <div class="grid">
+        <div class="card" title="AI-powered suggestions for better task management">
+          <i class="fas fa-brain" aria-hidden="true"></i>
+          <h3>AI-Powered Task Suggestions</h3>
+          <p>Get intelligent recommendations to optimize your workflow.</p>
+        </div>
+        <div class="card" title="Collaborate in real-time with your team">
+          <i class="fas fa-users" aria-hidden="true"></i>
+          <h3>Real-Time Team Collaboration</h3>
+          <p>Work seamlessly with your team from anywhere.</p>
+        </div>
+        <div class="card" title="Sync tasks across all your devices">
+          <i class="fas fa-sync-alt" aria-hidden="true"></i>
+          <h3>Cross-Device Sync</h3>
+          <p>Access your tasks on any device, anytime.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="section testimonials">
+    <div class="container">
+      <h2>What Users Say</h2>
+      <p class="subtitle">Loved by thousands worldwide</p>
+      <div class="grid">
+        <div class="card">
+          <i class="fas fa-quote-left" aria-hidden="true"></i>
+          <p>"Changed how I organize my work."</p>
+          <cite>- Sarah Johnson, Project Manager</cite>
+        </div>
+        <div class="card">
+          <i class="fas fa-quote-left" aria-hidden="true"></i>
+          <p>"Perfect for freelancers."</p>
+          <cite>- Mike Chen, Freelancer</cite>
+        </div>
+        <div class="card">
+          <i class="fas fa-quote-left" aria-hidden="true"></i>
+          <p>"Increased productivity by 40%."</p>
+          <cite>- Emily Davis, Entrepreneur</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="section pricing">
+    <div class="container">
+      <h2>Simple Pricing</h2>
+      <p class="subtitle">Choose the plan that fits your needs</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Free</h3>
+          <div class="price">$0<span>/month</span></div>
+          <ul>
+            <li>Up to 10 tasks</li>
+            <li>Basic reminders</li>
+            <li>Web access only</li>
+          </ul>
+          <button class="btn-outline">Get Started</button>
+        </div>
+        <div class="card featured">
+          <h3>Pro</h3>
+          <div class="price">$9<span>/month</span></div>
+          <ul>
+            <li>Unlimited tasks</li>
+            <li>AI suggestions</li>
+            <li>Cross-device sync</li>
+            <li>Team collaboration</li>
+          </ul>
+          <button class="btn-primary">Start Free Trial</button>
+        </div>
+        <div class="card">
+          <h3>Team</h3>
+          <div class="price">$19<span>/month</span></div>
+          <ul>
+            <li>Everything in Pro</li>
+            <li>Advanced analytics</li>
+            <li>Priority support</li>
+            <li>Custom integrations</li>
+          </ul>
+          <button class="btn-outline">Contact Sales</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> TaskFlow. All rights reserved.</p>
+      <div class="links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+      <div class="social">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Auth Modals -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Login</h2>
+      <form>
+        <input type="email" placeholder="Email" required />
+        <input type="password" placeholder="Password" id="loginPass" required />
+        <label><input type="checkbox" id="showPass"> Show Password</label>
+        <button type="submit" class="btn-primary">Login</button>
+        <p><a href="#" id="showSignup">Create Account</a> | <a href="#" id="showForgot">Forgot Password?</a></p>
+      </form>
+    </div>
+  </div>
+
+  <div id="signupModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Sign Up</h2>
+      <form>
+        <input type="text" placeholder="Full Name" required />
+        <input type="email" placeholder="Email" required />
+        <input type="password" placeholder="Password" id="signupPass" required />
+        <label><input type="checkbox" id="showPass2"> Show Password</label>
+        <button type="submit" class="btn-primary">Sign Up</button>
+        <p><a href="#" id="backLogin">Already have an account?</a></p>
+      </form>
+    </div>
+  </div>
+
+  <div id="forgotModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Reset Password</h2>
+      <form>
+        <input type="email" placeholder="Enter your email" required />
+        <button type="submit" class="btn-primary">Reset</button>
+        <p><a href="#" id="backLogin2">Back to Login</a></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
